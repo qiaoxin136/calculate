@@ -7,9 +7,10 @@ specifies that any user authenticated via an API key can "create", "read",
 "update", and "delete" any "Todo" records.
 =========================================================================*/
 const schema = a.schema({
-  Todo: a
+  Expense: a
     .model({
-      content: a.string(),
+      category: a.string(),
+      amount: a.float(),
     })
     .authorization((allow) => [allow.publicApiKey()]),
 });
