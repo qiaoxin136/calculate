@@ -9,7 +9,7 @@ specifies that any user authenticated via an API key can "create", "read",
 const schema = a.schema({
   Expense: a
     .model({
-      category: a.string(),
+      category: a.integer(),
       amount: a.float(),
     })
     .authorization((allow) => [allow.publicApiKey()]),

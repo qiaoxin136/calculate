@@ -29,7 +29,7 @@ function useExpenseAggregates() {
     let totalSum = 0;
 
     for (const e of items) {
-      const cat = e.category ?? "Uncategorized";
+      const cat = e.category ?? 0/* "Uncategorized" */;
       const amt = Number(e.amount ?? 0);
 
       totalSum += amt;
